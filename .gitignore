@@ -1,0 +1,10 @@
+
+# Ejecutables de Windows
+*.exe
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Archivos de configuracion de VS Code
+.vscode/
